@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --font-jost: "Jost", sans-serif;
+  --color-logocolor: #ff9800;
+  --color-dark: #191834;
+  --color-purple: #a755f7;
+  --color-blue: #0277ff;
+  --color-yellow: #ffcc00;
+  --shadow-box: rgba(0, 0, 0, 0.2) 0px 18px 50px -10px;
+}
+
+html {
+  background-color: #20203a;
+  font-size: 62.5%;
+  font-family: var(--font-jost);
+  color: white;
+}
+
+.active {
+  font-weight: 600;
+  border-bottom: 2px solid #ff9800;
+}
