@@ -194,7 +194,7 @@ const HomePage = () => {
       <div className="px-4">
         <Link
           to="/feedback"
-          className="inline-flex items-center gap-2
+          className="inline-flex items-center px-4 gap-2
       bg-cyan-500 hover:bg-cyan-600
       text-whites  font-semibold
        py-3 rounded-lg
