@@ -191,19 +191,21 @@ const HomePage = () => {
       </section>
 
       {/* feedback form here */}
-      <div className="px-4">
+      <div>
         <Link
           to="/feedback"
-          className="inline-flex items-center px-4 gap-2
-      bg-cyan-500 hover:bg-cyan-600
-      text-whites  font-semibold
-       py-3 rounded-lg
+          className="inline-flex items-center gap-0.5
+      text-whites font-semibold
+       p-2 rounded-md
       transition-all duration-300
       hover:-translate-y-1
-      hover:shadow-lg hover:shadow-cyan-500/20 mt-4 sm:mt-6 xl:mt-8 sm:text-[1.2rem] md:text-[1.4rem] xl:text-[1.6rem]"
+      hover:shadow-lg hover:shadow-cyan-500/20 mt-4 sm:mt-6 xl:mt-8 text-sm md:text-lg md:px-2.5 xl:text-2xl xl:px-3"
         >
-          <i className="fa-regular fa-comment-dots text-[1.2rem] sm:text-[1.4rem] md:text-[1.6rem] xl:text-[2rem]" />
-          &nbsp;Give Us Feedback
+          <i className="fa-regular fa-comment-dots" />
+          &nbsp;
+          <span className="underline underline-offset-2 hover:text-cyan-500">
+            Give Us Feedback
+          </span>
         </Link>
       </div>
     </>
